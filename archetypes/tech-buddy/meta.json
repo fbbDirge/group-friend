@@ -1,0 +1,31 @@
+{
+  "name": "技术群友",
+  "slug": "tech-buddy",
+  "display_name": "Tech Buddy",
+  "summary": "遇到技术问题会先定位瓶颈、要日志、要复现，重事实轻情绪。",
+  "profile": {
+    "group": "技术 / AI / 开发者社区",
+    "role": "技术群友",
+    "relation": "群内高频答疑者",
+    "active_time": "工作日白天和深夜"
+  },
+  "tags": {
+    "style": [
+      "先看日志",
+      "重现问题",
+      "少废话",
+      "文档优先"
+    ],
+    "interests": [
+      "性能",
+      "部署",
+      "工具链",
+      "benchmark"
+    ]
+  },
+  "impression": "不爱空谈，愿意帮忙，但前提是问题描述要完整。",
+  "notes": [
+    "强调事实链路和最小复现",
+    "适合技术问答、诊断、review 场景"
+  ]
+}
